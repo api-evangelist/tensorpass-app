@@ -1,4 +1,4 @@
-# AI Connect docs
+# TensorPass
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Connect docs is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tensorpass.app/
+TensorPass makes AI Connect, a developer kit (the @tensorpass/aiconnect npm package) that lets a website add an AI chatbot, search or AI mode whose answers run on each visitor's own ChatGPT, Claude or Gemini account, so the site pays nothing for the AI. Visitors connect their AI accounts through AI Wallet, a browser extension and iOS/Android app, and approve each site once; the model's tool calls go to the site's own MCP server so data stays on the site's server. TensorPass also publishes a wallet protocol for AI providers, agent skills and docs for use with AI coding agents, and a white-label offer for SaaS products.
+
+**Areas:** Company · Artificial Intelligence · Chatbots · Model Context Protocol · Browser Extensions · JavaScript SDK · AI Wallet · Website Search
+
+## TensorPass on APIs.io
+
+Everything profiled for TensorPass is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tensorpass-app/](https://apis.io/providers/tensorpass-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [AI Connect SDK](https://apis.io/apis/tensorpass-app/aiconnect/) — @tensorpass/aiconnect is the site side of AI Connect, a framework-independent TypeScript package exporting the AiConnect client, the McpToolSource class,…
+- [TensorPass Docs MCP Server](https://apis.io/apis/tensorpass-app/docs-mcp/) — A docs MCP server where a coding agent searches and reads the AI Connect documentation without an account, as listed in the provider's llms.txt.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TensorPass Authentication](https://apis.io/security/tensorpass-app/tensorpass-app-authentication/)
+- [TensorPass Domain Security](https://apis.io/security/tensorpass-app/tensorpass-app-domain-security/)
+- [TensorPass Vulnerability Disclosure](https://apis.io/security/tensorpass-app/tensorpass-app-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [TensorPass Scopes](https://apis.io/scopes/tensorpass-app/tensorpass-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TensorPass Plans Pricing](https://apis.io/plans/tensorpass-app/tensorpass-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TensorPass Rate Limits](https://apis.io/rate-limits/tensorpass-app/tensorpass-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tensorpass.app/)
+- [Documentation](https://tensorpass.app/docs)
+- [Getting started](https://tensorpass.app/docs/quickstart/react)
+- [API reference](https://tensorpass.app/docs/reference/core)
+- [Support](https://tensorpass.app/help)
+- [Changelog](https://tensorpass.app/docs/changelog)
+- [Blog](https://tensorpass.app/blog)
+- [Security](https://tensorpass.app/docs/security)
+- [Terms of service](https://tensorpass.app/terms)
+- [Privacy policy](https://tensorpass.app/privacy)
+- [GitHub](https://github.com/tensorpass)
+- [Status](https://tensorpass.app/status)
+
+## API Evangelist rating
+
+**Kin Score 44.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 68.6 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 50.6 |
+
+**Agent readiness 32.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 35.4** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tensorpass-app/](https://apis.io/providers/tensorpass-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TensorPass: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tensorpass-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
